@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leitura de Medidores</title>
+<meta name="theme-color" content="#0b4f7a">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icone-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#/" aria-label="Início">
+    <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.4c3.7 4.4 6.3 7.8 6.3 10.8a6.3 6.3 0 0 1-12.6 0c0-3 2.6-6.4 6.3-10.8z" fill="#5fd0ee"/><path d="M9 14.2a3 3 0 0 0 3 3" stroke="#0b4f7a" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+    <span id="marca-nome">Leitura de Medidores</span>
+  </a>
+  <nav id="nav" class="nav" aria-label="Navegação"></nav>
+  <div id="usuario" class="usuario" hidden><span id="usuario-nome"></span><button id="sair" class="btn-sair">Sair</button></div>
+</header>
+<div id="demo" class="faixa-demo" hidden>Modo demonstração: os dados ficam só neste navegador. <button id="demo-reset">Reiniciar exemplo</button></div>
+<div id="pend" class="faixa-pend" hidden></div>
+<main id="view" class="view"><div class="carregando"><span class="spin"></span></div></main>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+<div id="modais"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
